@@ -1,0 +1,289 @@
+/* ======================================================
+   RESET & CÀI ĐẶT CHUNG
+====================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background-color: #DCDCDC;
+  color: rgb(56, 56, 56);
+  line-height: 1.6;
+}
+
+/* ======================================================
+   HEADER
+====================================================== */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  transition: all 0.5s ease;
+  z-index: 1000;
+}
+
+header.scrolled {
+  background: #DCDCDC;
+  padding: 15px 60px;
+  backdrop-filter: blur(6px);
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+}
+
+nav a {
+  color: rgb(56, 56, 56);
+  text-decoration: none;
+  margin-left: 40px;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: opacity 0.3s ease;
+}
+
+nav a:hover {
+  opacity: 0.7;
+}
+
+nav a.active {
+  border-bottom: 1px solid rgb(56, 56, 56);
+}
+
+/* ======================================================
+   CONTACT SECTION
+====================================================== */
+.contact {
+  max-width: 800px;
+  margin: 160px auto 80px; /* tránh dính header */
+  padding: 80px 20px;
+  background: transparent;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.form-row {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+span {
+  color: gray;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+small {
+  color: gray;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+input,
+select {
+  border: none;
+  border-bottom: 1px solid #000;
+  background: transparent;
+  padding: 8px 0;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-bottom: 1px solid #0078ff;
+}
+
+/* nút */
+button {
+  align-self: flex-start;
+  padding: 10px 30px;
+  border: 1px solid #000;
+  background: transparent;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  background: #000;
+  color: #fff;
+}
+/* Popup cảm ơn */
+.popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(56,56,56,0.9);
+  color: #fff;
+  padding: 20px 40px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  z-index: 2000;
+  text-align: center;
+}
+.popup.show {
+  display: block;
+}
+.popup-content p {
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/*------------------------------------------------------------------- Footer cơ bản--------------------------------------------------------------------------------------------------------------------------------------------- */
+footer {
+  background: #DCDCDC;
+  color: rgb(56,56,56);
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  padding: 40px 80px;
+  line-height: 1.6;
+}
+
+/* -------------------- LIÊN KẾT CHUNG -------------------- */
+footer a {
+  color: rgb(56,56,56); 
+  text-decoration: none;
+  margin: 0 10px 0 -2px;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: rgb(56,56,56);
+}
+
+/* -------------------- Phần trên: liên hệ & menu -------------------- */
+.footer-top {
+  border-top: 1.5px solid rgb(56,56,56);
+  padding-top: 15px; 
+  display: flex;
+  justify-content: space-between; /* đẩy số điện thoại và menu ra 2 đầu */
+  align-items: center;
+  flex-wrap: wrap;
+   padding-bottom: 15px;
+  margin-bottom: 25px;
+width: 100%; 
+}
+.footer-contact {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+}
+.footer-contact span {
+ color: rgb(56,56,56);
+  font-size: 1rem;
+ 
+}
+.footer-contact a {
+ 
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.footer-contact a:hover {
+  opacity: 0.7;
+}
+.footer-menu a {
+  margin: 0 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+/* -------------------- Phần giữa: logo & mạng xã hội -------------------- */
+
+/* Phần giữa */
+.footer-middle {
+  display: flex;
+  justify-content: center; /* logo giữa */
+  align-items: center;
+  position: relative; /* để icon căn phải */
+  margin-bottom: 20px;
+  margin-top: -50px;
+}
+
+/* Logo giữa */
+.footer-center {
+  text-align: center;
+}
+
+.footer-center img {
+  width: 160px;
+  height: auto;
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.footer-center p {
+  margin: 0;
+  font-size: 0.9rem;
+  margin-top: -35px; 
+}
+
+/* Social icons bên phải */
+.footer-right {
+  position: absolute;
+  right: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.footer-right .social {
+  display: flex;
+  gap: 10px;
+}
+
+.social a {
+  font-size: 1.3rem;
+  color: rgb(56,56,56);
+  transition: transform 0.3s;
+}
+.social a:hover {
+  transform: scale(1.2);
+}
+
+/* Bản quyền */
+.footer-bottom {
+  padding-top: 15px;
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.footer-bottom a {
+  color: rgb(56,56,56);
+  font-weight: 500;
+}

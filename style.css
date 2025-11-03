@@ -1,0 +1,220 @@
+/* Cài đặt tổng thể */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background-color: #DCDCDC;
+  color: #fff;
+  height: 200vh; /* để test hiệu ứng cuộn */
+  line-height:1.6;
+}
+
+/* ----- ------------------------------------------------------------------------------------------------------------LOGO ĐẦU TRANG -------------------------------------------------------------------------------------------- */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  transition: all 0.5s ease;
+  z-index: 1000;
+}
+
+/* Khi cuộn */
+header.scrolled {
+  background: #DCDCDC; /* 🔹 MÀU NỀN HEADER */
+  padding: 15px 60px;
+  backdrop-filter: blur(6px);
+}
+
+.logo img {
+  width: auto;           /* 🔹 Kích thước logo */
+  height: 40px;
+
+}
+
+
+/* ----------------------------------------------------------------------------------------------CHỈNH PHẦN CONTACT, GIỚI THIỆU----------------------------------------------------------------------------------------------- */
+nav a {
+  color: rgb(56,56,56);
+  text-decoration: none;
+  margin-left: 40px;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: opacity 0.3s ease;
+}
+
+nav a:hover {
+  opacity: 0.7;
+}
+
+/* --- ------------------------------------------------------------------------------------------------------VIDEO NỀN--------------------------------------------------------------------------------------------- --- */
+.VDEO {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.VDEO-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Giúp video bao phủ toàn màn hình */
+  z-index: -1;
+}
+
+/* ----------------------------------------------------------------------------------------------------- Phần giới thiệu ----------------------------------------------------------------------------------------------------------- */
+.intro {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 60px; /* thêm padding-top để không dính header cố định */
+  opacity: 1;
+  transform: translateY(60px);
+  transition: all 1s ease-out;
+}
+
+.intro.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.intro-text {
+  max-width: 800px;
+  text-align: center;
+}
+
+.intro-text p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 20px;
+}
+
+.signature {
+  font-size: 0.9rem;
+  font-style: italic;
+  letter-spacing: 2px;
+  color: #555;
+}
+
+
+/*------------------------------------------------------------------- Footer cơ bản--------------------------------------------------------------------------------------------------------------------------------------------- */
+footer {
+  background: #DCDCDC;
+  color: rgb(56,56,56);
+  font-family: 'Poppins', sans-serif;
+  padding: 40px 80px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* -------------------- LIÊN KẾT CHUNG -------------------- */
+footer a {
+  color: rgb(56,56,56); 
+  text-decoration: none;
+  margin: 0 10px 0 -2px;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: rgb(56,56,56);
+}
+
+/* -------------------- Phần trên: liên hệ & menu -------------------- */
+.footer-top {
+  border-top: 1.5px solid rgb(56,56,56);
+  padding-top: 15px; 
+  display: flex;
+  justify-content: space-between; /* đẩy số điện thoại và menu ra 2 đầu */
+  align-items: center;
+  flex-wrap: wrap;
+   padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.footer-menu a {
+  margin: 0 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+/* -------------------- Phần giữa: logo & mạng xã hội -------------------- */
+
+/* Phần giữa */
+.footer-middle {
+  display: flex;
+  justify-content: center; /* logo giữa */
+  align-items: center;
+  position: relative; /* để icon căn phải */
+  margin-bottom: 20px;
+  margin-top: -50px;
+}
+
+/* Logo giữa */
+.footer-center {
+  text-align: center;
+}
+
+.footer-center img {
+  width: 160px;
+  height: auto;
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.footer-center p {
+  margin: 0;
+  font-size: 0.9rem;
+  margin-top: -35px; 
+}
+
+/* Social icons bên phải */
+.footer-right {
+  position: absolute;
+  right: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.footer-right .social {
+  display: flex;
+  gap: 10px;
+}
+
+.social a {
+  font-size: 1.3rem;
+  color: rgb(56,56,56);
+  transition: transform 0.3s;
+}
+.social a:hover {
+  transform: scale(1.2);
+}
+
+/* Bản quyền */
+.footer-bottom {
+  padding-top: 15px;
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.footer-bottom a {
+  color: rgb(56,56,56);
+  font-weight: 500;
+}
